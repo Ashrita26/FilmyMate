@@ -129,18 +129,6 @@ Instead of providing a generic chatbot experience, FilmyMate focuses on making A
 
 ---
 
-## 👩‍💻 Developer
-
-**Ashrita Davaleswarapu**
-
-B.Tech – Computer Science and Engineering
-
-- GitHub: [@Ashrita26](https://github.com/Ashrita26)
-- Project: [FilmyMate](https://github.com/Ashrita26/FilmyMate)
-- Live Application: [Try FilmyMate](https://filmymate-ashrita.streamlit.app/)
-
----
-
 ⭐ If you like FilmyMate, consider giving this repository a star!
 
 **Made with ❤️, Python, and AI.**
